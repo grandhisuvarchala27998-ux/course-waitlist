@@ -1,0 +1,15 @@
+{
+  "name": "course-waitlist-service",
+  "version": "1.0.0",
+  "description": "Bounded course-registration service slice with enrollment, drop, and FIFO waitlist promotion.",
+  "type": "module",
+  "main": "src/courseOfferingService.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "cli": "node src/cli.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
